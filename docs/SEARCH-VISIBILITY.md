@@ -41,7 +41,7 @@ Do not point canonicals at the apex domain. Do not add a `routes` block to `rend
 7. Leave FormSubmit (`https://formsubmit.app/f/q8vhg24vbb`), the `data-lead-form` values, and the Redfin stat hooks (`data-target`, source links, and the "updated …" line) in place.
 8. Run `python3 scripts/check_seo.py`, `python3 scripts/check_clean_urls.py`, and `python3 scripts/check_guides.py`. Preview with `python3 scripts/preview.py` and click the mobile Menu, one form (do not submit a real lead), and the main links.
 
-The homepage market counters include the published November 2026 figures in the HTML, so they stay visible when JavaScript is off. The count-up script still replaces those figures while it animates. Guide pages are one `.html` file each and are linked from the Guides menu and the footer. `styles/site.css` is the shared chrome for those pages; the original six pages keep their inline styles. Do not add extensionless copies of the new pages.
+The homepage market counters include the published December 2026 figures in the HTML, so they stay visible when JavaScript is off. The count-up script still replaces those figures while it animates. Guide pages are one `.html` file each and are linked from the Guides menu and the footer. `styles/site.css` is the shared chrome for those pages; the original six pages keep their inline styles. Do not add extensionless copies of the new pages.
 
 ## Images
 

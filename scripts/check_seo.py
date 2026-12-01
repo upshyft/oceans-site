@@ -114,9 +114,9 @@ if len(set(descriptions.values())) != len(descriptions):
 index = load("index.html")
 for needle in (
     "https://www.redfin.com/neighborhood/547182/CA/Rancho-Palos-Verdes/South-Bay/housing-market",
-    "updated November 2026",
-    'data-target="3285935"',
-    'data-target="1.3"',
+    "updated December 2026",
+    'data-target="3784867"',
+    'data-target="1.4"',
     'data-lead-form="contact"' if False else "FORM_SUBJECTS",
 ):
     if needle not in index:
