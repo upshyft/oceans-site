@@ -35,6 +35,8 @@ h3.compare-label{margin:0 0 8px;font-family:"Cormorant Garamond",serif;font-weig
 .faq-item{background:#fcfbf8;border:1px solid rgba(19,37,58,.12);border-radius:16px;padding:0 16px}
 .faq-item summary{cursor:pointer;padding:14px 0;font-weight:700;color:#13253a}
 .faq-item summary:focus-visible{outline:3px solid #062b4b;outline-offset:3px}
+.team-card-name a{color:inherit;text-decoration:underline;text-underline-offset:4px}
+.team-card-name a:focus-visible{outline:3px solid #062b4b;outline-offset:3px}
 .section .faq-item p{margin:0 0 14px;color:#314154}
 h1.page-title{max-width:18em;font-size:clamp(2.5rem,5vw,4rem);line-height:.98;letter-spacing:-.03em;color:#062b4b}
 .page-hero .lede{max-width:62ch;color:#314154}
